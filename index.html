@@ -40,6 +40,19 @@ footer{background:#111;color:#ddd;text-align:center;padding:25px 15px;margin-top
   img { max-width: 100% !important; height: auto !important; }
   body { overflow-x: hidden !important; }
 </style>
+  <style>
+/* --- AKADOT ANIMATIONS - LIGHT --- */
+@keyframes slideIn { from { transform: translateX(-100%); opacity:0; } to { transform: translateX(0); opacity:1; } }
+@keyframes fadeUp { from { transform: translateY(30px); opacity:0; } to { transform: translateY(0); opacity:1; } }
+@keyframes bounceBtn { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes zoomCard { from { transform: scale(0.9); } to { transform: scale(1); } }
+
+.hero-title { animation: slideIn 1s ease-out; }
+.fade-box { animation: fadeUp 0.8s ease-out; }
+.card { animation: zoomCard 0.5s ease; transition: transform 0.3s; }
+.card:hover { transform: scale(1.05); }
+.float-whatsapp { animation: bounceBtn 2s infinite; position: fixed; bottom: 20px; right: 20px; z-index: 999; }
+</style>
 </head>
 
   <body>
