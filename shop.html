@@ -88,6 +88,43 @@
   <p>© Akadot Modern Edge Carpentry- Akadot Parish, Kumi District</p>
   <p>WhatsApp: +256 785 922819</p>
 </div>
+<!-- AKADOT PRODUCT DETAIL LIKE COMEAGAIN -->
+<div style="background:#f2f2f2;padding:15px;border-radius:10px;margin:10px;font-family:Arial;">
+<p style="color:green;font-weight:bold;">Status: <span style="color:#7CB342;">In stock ✅</span></p>
+<p>Redefine your sleeping with our Akadot Finished Bed Double. Strong wood, beautiful headboard, modern design and comfort for your home.</p>
+<p>Category: <a href="#" style="color:#0099cc;text-decoration:none;">Beddings</a></p>
 
+<p style="font-size:28px;color:#E64A19;font-weight:bold;margin:5px 0;">UGX600,000</p>
+<p style="color:#888;margin:0;"><s>UGX800,000</s> <span style="color:#E64A19;">(-25%)</span></p>
+
+<p style="margin-top:15px;">Quantity:</p>
+<div style="display:flex;background:#fff;border:1px solid #ddd;">
+<button onclick="changeQty(-1)" style="flex:1;font-size:22px;padding:10px;border:none;background:#fff;">−</button>
+<span id="qty" style="flex:1;text-align:center;padding:12px;font-weight:bold;">1</span>
+<button onclick="changeQty(1)" style="flex:1;font-size:22px;padding:10px;border:none;background:#fff;">+</button>
+</div>
+
+<button onclick="addToOrder('Finished Bed – Double',600000)" style="width:100%;background:#000;color:#fff;padding:15px;border:none;font-weight:bold;font-size:16px;margin-top:15px;border-radius:5px;">Add to cart</button>
+
+<button onclick="buyNow()" style="width:100%;background:#A4D037;color:#fff;padding:15px;border:none;font-weight:bold;font-size:16px;margin-top:10px;border-radius:5px;">Buy Now</button>
+
+<p style="text-align:center;color:#888;">♡ Wishlist &nbsp;&nbsp; 📊 Compare</p>
+
+<button onclick="sendOrder()" style="width:100%;background:#00C853;color:#fff;padding:15px;border:none;font-weight:bold;font-size:16px;border-radius:5px;">📲 Order Via WhatsApp</button>
+</div>
+
+<script>
+let qty = 1;
+function changeQty(n){
+  qty = qty + n;
+  if(qty < 1) qty = 1;
+  if(qty > 10) qty = 10;
+  document.getElementById('qty').innerText = qty;
+}
+function buyNow(){
+  let msg = "Hello Akadot! I want to BUY NOW:%0A" + qty + " x Finished Bed – Double - 600,000/-%0A" + "TOTAL: " + (qty*600000).toLocaleString() + "/-";
+  window.open("https://wa.me/256785922819?text=" + msg);
+}
+</script>
 </body>
 </html>
